@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marvel Studio — Bringing Ideas to Life</title>
+    <meta name="description" content="Marvel Studio crafts branding, UI/UX, and web design that bring ideas to life. Modern, responsive, and professional." />
+    <link rel="canonical" href="/plain.html" />
+
+    <meta property="og:title" content="Marvel Studio — Bringing Ideas to Life" />
+    <meta property="og:description" content="Branding, UI/UX, and web design crafted with precision and style." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/placeholder.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Marvel Studio — Bringing Ideas to Life" />
+    <meta name="twitter:description" content="Branding, UI/UX, and web design crafted with precision and style." />
+    <meta name="twitter:image" content="/placeholder.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- <header class="site-header">
+      <nav class="container nav" aria-label="Main Navigation">
+        <a class="logo" href="#hero" aria-label="Marvel Studio home">Marvel Studio</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header> -->
+
+    <main id="hero" class="hero" role="main">
+      <section class="hero-inner">
+        <h1>Marvel Studio</h1>
+        <p class="tagline">Bringing Ideas to Life</p>
+        <a href="#about" class="btn btn-accent" aria-label="Explore about section">Explore</a>
+      </section>
+    </main>
+
+    <section id="about" class="section about">
+      <div class="container narrow">
+        <h2>About Us</h2>
+        <p>
+          At Marvel Studio, we turn creative visions into digital reality. Our team blends design and technology to craft engaging user experiences that captivate and inspire.
+        </p>
+        <p>
+          With a passion for innovation and attention to detail, we partner with businesses to bring their brand stories to life through exceptional digital solutions.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="cards">
+          <article class="card" aria-label="Branding">
+            <div class="icon" aria-hidden="true">
+              <!-- Palette Icon -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3a9 9 0 1 0 0 18h2.5a2.5 2.5 0 0 0 0-5H14a2 2 0 0 1-2-2V8a5 5 0 0 1 5-5H12Z" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3>Branding</h3>
+            <p>Memorable identities that resonate with your audience and stand out in the market.</p>
+          </article>
+
+          <article class="card" aria-label="UI/UX Design">
+            <div class="icon" aria-hidden="true">
+              <!-- Layers Icon -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3 3 8l9 5 9-5-9-5Zm0 8L3 16l9 5 9-5-9-5Z" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>Intuitive interfaces and seamless experiences that delight and engage users.</p>
+          </article>
+
+          <article class="card" aria-label="Web Design">
+            <div class="icon" aria-hidden="true">
+              <!-- Globe Icon -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M3 12h18M12 3c3 3.5 3 14.5 0 18-3-3.5-3-14.5 0-18Z" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3>Web Design</h3>
+            <p>Responsive, high-performance websites built with modern best practices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container narrow">
+        <h2>Get in Touch</h2>
+        <p class="section-lead">Have a project in mind? Let's bring your vision to life.</p>
+        <form id="contactForm" class="form" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="your.email@example.com" required />
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell us about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent wide">Send Message</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Marvel Studio. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
